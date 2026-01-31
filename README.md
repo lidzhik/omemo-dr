@@ -1,3 +1,5 @@
+Forked from https://dev.gajim.org/gajim/omemo-dr
+
 Initial codebase was forked from https://github.com/tgalal/python-axolotl but has since been heavily rewritten.
 
 # Dependencies
